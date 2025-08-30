@@ -1,0 +1,16 @@
+{
+  "host": "your-server.com",
+  "username": "your-username",
+  "privateKeyPath": "~/.ssh/id_rsa",
+  
+  "frontendPath": "/var/www",
+  "frontendUser": "www-data",
+  
+  "backendPath": "/opt/flerwin-app",
+  "backendUser": "flerwin-website",
+  
+  "dbPath": "/var/lib/flerwin-website/database.db",
+  "serverPort": 3000,
+  "serviceName": "flerwin-website",
+  "sharedGroup": "flerwin-group"
+}
